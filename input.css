@@ -85,4 +85,21 @@ button svg {
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 6px rgba(0,0,0,0.1);
+    border-left:6px solid #facc15;
+}
+.profile-img{
+    width:45px;
+    height:45px;
+    background:#facc15; /* yellow */
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.profile-img img{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    object-fit:cover;
 }
