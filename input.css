@@ -1,0 +1,88 @@
+@import "tailwindcss";
+svg{
+    width: 30px;
+    height: 20px;
+    margin-left:-30px;
+    margin-top: -20px;
+    
+}
+a{
+    gap: 10px;
+}
+/* From Uiverse.io by SpatexDEV */ 
+button {
+  border: none;
+  display: flex;
+  padding: 0.75rem 1.5rem;
+  background-color: #488aec;
+  color: #ffffff;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  text-transform: uppercase;
+  vertical-align: middle;
+  align-items: center;
+  border-radius: 0.5rem;
+  user-select: none;
+  gap: 0.75rem;
+  box-shadow:
+    0 4px 6px -1px #488aec31,
+    0 2px 4px -1px #488aec17;
+  transition: all 0.6s ease;
+}
+
+button:hover {
+  box-shadow:
+    0 10px 15px -3px #488aec4f,
+    0 4px 6px -2px #488aec17;
+}
+
+button:focus,
+button:active {
+  opacity: 0.85;
+  box-shadow: none;
+}
+
+button svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.main-section{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    background-color:#f9f9f9;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.announcement{
+    grid-column:2;
+    border: 1px solid #ddd;
+     background-color:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+.trending{
+    border: 1px solid #ddd;
+     background-color:#fff;
+    padding:4px;
+    border-radius:10px;
+    box-shadow:0 4px 6px rgba(0,0,0,0.1);
+
+}
+.cards{
+    background-color:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
